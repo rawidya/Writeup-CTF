@@ -1,8 +1,8 @@
-# 🚩 CTF Writeups Collection
+# CTF Writeups Collection
 
 A collection of my CTF writeups, solvers, and competition notes — written while preparing for and competing in cybersecurity competitions. Each writeup focuses on the **thought process and methodology**, not just the final flag.
 
-## 📂 Repository Structure
+## Repository Structure
 
 | Folder | Contents |
 |---|---|
@@ -11,7 +11,7 @@ A collection of my CTF writeups, solvers, and competition notes — written whil
 | [`Arkavidia10/`](./Arkavidia10) | Writeup for **Arkavidia 10.0 CTF** (finalist) |
 | [`OverTheWire/`](./OverTheWire) | OverTheWire (Bandit, Leviathan, etc.) walkthrough notes |
 
-## 🧠 Hack The Box Highlights
+## Hack The Box Highlights
 
 | Category | Challenges |
 |---|---|
@@ -22,7 +22,7 @@ A collection of my CTF writeups, solvers, and competition notes — written whil
 
 See [`HackTheBox/README.md`](./HackTheBox/README.md) for the full category index.
 
-## 🛠️ Tools Commonly Used
+## Tools Commonly Used
 
 - **Reversing & Debugging**: IDA Pro / Free, Ghidra, GDB + pwndbg, `strings`, `strace`, UPX
 - **Web**: Burp Suite, browser DevTools, `curl`
@@ -30,7 +30,7 @@ See [`HackTheBox/README.md`](./HackTheBox/README.md) for the full category index
 - **Misc & Forensics**: Wireshark, `binwalk`, `exiftool`, `zsteg`, `steghide`
 - **Environment**: Kali Linux / Arch Linux, Python 3
 
-## 📝 Writeup Template
+## Writeup Template
 
 Each writeup in this repo generally follows this structure:
 
@@ -40,8 +40,8 @@ Each writeup in this repo generally follows this structure:
 4. **Tooling** — tools used and why.
 5. **Flag & Takeaways** — result and lessons learned.
 
-> ⚠️ Flags are included for educational purposes. Please don't use these writeups to cheat on active challenges.
+> Flags are included for educational purposes. Please don't use these writeups to cheat on active challenges.
 
 ---
 
-*Happy hacking!* 🚀
+*Happy hacking!*
