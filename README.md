@@ -1,53 +1,47 @@
 # 🚩 CTF Writeups Collection
 
-Welcome to my WU collection, I hope this can help you learn about CTF and cybersecurity.
+A collection of my CTF writeups, solvers, and competition notes — written while preparing for and competing in cybersecurity competitions. Each writeup focuses on the **thought process and methodology**, not just the final flag.
 
-## 📂 Folder Structure
-Files are organized by competition or platform:
-- `OverTheWire/`: Challenges from the OverTheWire platform (Bandit, Leviathan, etc.).
-- `JCC2025/`: Documentation from the JCC 2025 (Pemuda Sintaks) competition.
-- `Arkavidia10/`: Documentation from the Arkavidia 10 competition.
+## 📂 Repository Structure
 
----
+| Folder | Contents |
+|---|---|
+| [`HackTheBox/`](./HackTheBox) | 27 Hack The Box challenge writeups across Binary Exploitation, Reverse Engineering, Cryptography, and Misc — with solver scripts where applicable |
+| [`JCC2025/`](./JCC2025) | Full writeup for **Jatim Cybersecurity Competition (JCC) 2025** — Pemuda Sintaks team |
+| [`Arkavidia10/`](./Arkavidia10) | Writeup for **Arkavidia 10.0 CTF** (finalist) |
+| [`OverTheWire/`](./OverTheWire) | OverTheWire (Bandit, Leviathan, etc.) walkthrough notes |
 
-## 🏆 Professional Writeup Guide
+## 🧠 Hack The Box Highlights
 
-A good writeup is not just about providing the "flag," but about explaining the **thought process** and **methodology**. Here is a guide to creating high-quality writeups:
+| Category | Challenges |
+|---|---|
+| **Binary Exploitation** | [Exatlon](./HackTheBox/Binary-Exploitation/Exatlon/README.md), [Hubbub](./HackTheBox/Binary-Exploitation/Hubbub/README.md) |
+| **Reverse Engineering** | [Bypass](./HackTheBox/Reverse-Engineering/Bypass/README.md), [BinCrypt-Breaker](./HackTheBox/Reverse-Engineering/BinCrypt-Breaker/README.md), [Wayback](./HackTheBox/Reverse-Engineering/Wayback/README.md), [Regas-Town](./HackTheBox/Reverse-Engineering/Regas-Town/README.md), [Virtually-Mad](./HackTheBox/Reverse-Engineering/Virtually-Mad/README.md) |
+| **Cryptography** | [Wonky-AES](./HackTheBox/Cryptography/Wonky-AES/README.md), [Hexecution](./HackTheBox/Cryptography/Hexecution/README.md), [Noncesense-Encryption](./HackTheBox/Cryptography/Noncesense-Encryption/README.md), [Untrusted-Node](./HackTheBox/Cryptography/Untrusted-Node/README.md), [QLotto](./HackTheBox/Cryptography/QLotto/README.md), [Maze](./HackTheBox/Cryptography/Maze/README.md), and more |
+| **Misc** | [Broken-Shell](./HackTheBox/Misc/Broken-Shell/README.md), [Micro-Storage](./HackTheBox/Misc/Micro-Storage/README.md), and more |
 
-### 1. Basic Information (Header)
-Provide context at the beginning of the document:
-- **Challenge Name**: The title of the challenge.
-- **Category**: (Web, Pwn, Crypto, Forensics, Reverse Engineering, Misc).
-- **Points/Difficulty**: How challenging it was.
-- **Description**: A short summary of the challenge prompt.
+See [`HackTheBox/README.md`](./HackTheBox/README.md) for the full category index.
 
-### 2. Analysis & Observation
-Explain what you observed initially:
-- Files provided (e.g., source code, binary, image).
-- Initial scanning results (nmap, strings, file command, etc.).
-- Identified vulnerability points.
+## 🛠️ Tools Commonly Used
 
-### 3. Exploitation Steps (Step-by-Step)
-This is the core section. Use clear language:
-- **Workflow**: "First I tried X, then I discovered Y."
-- **Code Snippets**: Include relevant code parts or Python solver scripts.
-- **Screenshots**: Visualize critical steps.
+- **Reversing & Debugging**: IDA Pro / Free, Ghidra, GDB + pwndbg, `strings`, `strace`, UPX
+- **Web**: Burp Suite, browser DevTools, `curl`
+- **Crypto**: Python (`pycryptodome`, `gmpy2`, `sympy`), CyberChef
+- **Misc & Forensics**: Wireshark, `binwalk`, `exiftool`, `zsteg`, `steghide`
+- **Environment**: Kali Linux / Arch Linux, Python 3
 
-### 4. Tooling
-Mention the tools you used:
-- e.g., `Burp Suite` for HTTP manipulation, `GDB/Pwndbg` for debugging, `CyberChef` for decryption.
+## 📝 Writeup Template
 
-### 5. Conclusion & Flag
-Provide the final result:
-- **Flag**: `FLAG{example_flag_here}`
-- **Learnables**: What you learned from this challenge to remember in the future.
+Each writeup in this repo generally follows this structure:
 
----
+1. **Challenge Summary** — name, category, difficulty, and description.
+2. **Recon & Analysis** — initial observations, file types, scanning results, and identified weakness.
+3. **Exploitation / Solution** — step-by-step reasoning with code snippets and screenshots.
+4. **Tooling** — tools used and why.
+5. **Flag & Takeaways** — result and lessons learned.
 
-## 💡 Quick Tips
-- **Use Markdown (.md)**: More flexible and easier to read directly on GitHub/GitLab.
-- **Save Payloads**: Always keep your payloads in the same folder for future reference.
-- **Clear & Concise**: Avoid overly wordy explanations.
+> ⚠️ Flags are included for educational purposes. Please don't use these writeups to cheat on active challenges.
 
 ---
-*Happy Hacking!* 🚀
+
+*Happy hacking!* 🚀
